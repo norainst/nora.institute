@@ -1,0 +1,38 @@
+W24-02 | Evidence record for an archival asteroid candidate
+H. Oga, Nora Institute
+https://nora.institute/w24-02/
+First published on 31 December 2026 (UTC).
+
+Our internal log records the first link we made between three nights
+of archival detections at about 03:45 UTC on 31 December 2026.
+This is a search log time. The original exposures were taken earlier.
+
+SHA-256 of the private evidence inventory
+0f7cfba6c429ba9ade528f73d9009f5da8875e1568eeb68b014449d1654f23d3
+
+SHA-256 of the corrected 30-position file listed in that inventory
+d8463e7cfc57416949fbf8651c7da8747b2a135277770d1104e17b008af31377
+
+FreeTSA timestamp for the inventory digest
+2026-12-31T17:40:04.184Z
+https://nora.institute/w24-02/response.tsr
+
+The timestamp shows that the inventory digest existed by that time.
+It does not cover the research note or establish authorship, novelty
+or discovery priority. W24-02 is a working name.
+
+Verification
+
+Use OpenSSL 3. The LibreSSL 3.3.6 supplied with some macOS versions may report an "ess signing certificate error".
+
+The two hashes refer to complete files. The signed response concerns
+only the first hash. To verify it, save response.tsr, obtain and check
+the FreeTSA root certificate (cacert.pem) independently through
+https://www.freetsa.org/ and run these commands with OpenSSL.
+
+openssl ts -reply -in response.tsr -text
+openssl ts -verify -in response.tsr -digest 0f7cfba6c429ba9ade528f73d9009f5da8875e1568eeb68b014449d1654f23d3 -CAfile cacert.pem
+
+The second hash is published for future comparison. Checking its
+inclusion in the inventory and matching it to the positions requires
+access to the private files. Neither file is distributed here.
