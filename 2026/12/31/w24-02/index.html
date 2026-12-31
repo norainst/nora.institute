@@ -8,6 +8,7 @@
 <meta name="author" content="H. Oga">
 <meta name="description" content="A candidate asteroid identified in public archival images on 31 December 2026. Measurements, tests, limitations and timestamped evidence from Nora Institute.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
 <title>Ten nights, one faint moving object? | W24-02</title>
 <style>
 body { max-width: 72ch; margin: 1em auto; padding: 0 .8em; line-height: 1.45; overflow-wrap: anywhere }
@@ -20,6 +21,15 @@ th:first-child, caption { text-align: left }
 thead { border-bottom: 1px solid }
 figure, table { break-inside: avoid }
 @media print { h2, h3 { break-after: avoid } }
+@media screen and (prefers-color-scheme: dark) {
+  body { background: #171717; color: #ededed }
+  a:link { color: #91caff }
+  a:visited { color: #d1b5ff }
+  svg [fill="black"] { fill: currentColor }
+  svg [stroke="black"] { stroke: currentColor }
+  svg [fill="white"] { fill: #171717 }
+}
+@media print { :root { color-scheme: light } }
 </style>
 </head>
 <body>

@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
   <title>nora.institute</title>
   <style>
     body {
@@ -21,6 +22,13 @@
       color: #222;
       letter-spacing: 0.05em;
     }
+    @media screen and (prefers-color-scheme: dark) {
+      body { background: #171717; color: #ededed }
+      a:link { color: #91caff }
+      a:visited { color: #d1b5ff }
+      h1 { color: inherit }
+    }
+    @media print { :root { color-scheme: light } }
   </style>
 </head>
 <body>
